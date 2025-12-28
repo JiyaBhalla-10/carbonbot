@@ -40,6 +40,6 @@ CarbonBot is a smart, interactive chatbot built using **React** and **Tailwind C
 
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/NancyJangra/carbonbot.git
+   git clone https://github.com/JiyaBhalla-10/carbonbot.git
    cd carbonbot
   
